@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DjibHandY</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Roboto', sans-serif; background: #f7f8fa; color: #333; }
+
+    header {
+      background: red;
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 { font-size: 26px; font-weight: 700; }
+
+    .container { max-width: 1000px; margin: 20px auto; padding: 0 15px; }
+
+    .description {
+      background: white;
+      padding: 25px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555;
+    }
+    .description strong { color: #111; }
+
+    #searchBar {
+      width: 100%;
+      padding: 15px 20px;
+      margin-bottom: 30px;
+      border: none;
+      border-radius: 50px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    #searchBar:focus { outline: none; box-shadow: 0 4px 12px rgba(24,119,242,0.3); }
+
+    .category {
+      margin-bottom: 40px;
+    }
+    .category h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #1877f2;
+      border-bottom: 2px solid #1877f2;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .personnel {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .personnel:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .personnel h3 { font-size: 18px; font-weight: 500; margin-bottom: 5px; color: #111; }
+    .personnel p { font-size: 15px; color: #555; margin-bottom: 5px; }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+      font-weight: 500;
+      margin-right: 10px;
+      margin-top: 10px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+    .btn-call { background: #28a745; }
+    .btn-call:hover { background: #218838; }
+    .btn-whatsapp { background: #25d366; }
+    .btn-whatsapp:hover { background: #1ebe57; }
+
+    @media(max-width:700px){
+      .btn { display: block; margin-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DjibHandY</h1>
+  </header>
+
+  <div class="container">
+    <div class="description">
+      Bienvenue sur <strong>DjibHandY</strong> ! Nous mettons à votre disposition les meilleurs professionnels, agréés et expérimentés.  
+      Retrouvez facilement du personnel fiable pour vos besoins : <strong>Climatisation, Plomberie, Électricité, Mécanique, Soutien scolaire, Informatique, Peinture, Menuiserie</strong>.  
+      Un service rapide, sûr et local pour tous vos besoins à Djibouti.
+    </div>
+
+    <input type="text" id="searchBar" placeholder="🔍 Rechercher un service ou un personnel...">
+
+    <!-- CATEGORIES -->
+    <div class="category" id="climatisation">
+      <h2>Climatisation / Réfrigération</h2>
+      <div class="personnel"><h3>Ali Mohamed</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Hassan Ahmed</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Salim Ahmed</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Batio Houmed</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="plomberie">
+      <h2>Plomberie</h2>
+      <div class="personnel"><h3>Mohamed Ahmed</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Hassan Mohamed</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Naguib Mahfoud</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Aich Ahmed</h3><p>Quartier : Quarier 3</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="electricite">
+      <h2>Électricité / Électroménager</h2>
+      <div class="personnel"><h3>Gouled Adoweh</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Elmi Abdikani</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Kamil Hassan</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Ahmed Abdoulkader</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="mecanique">
+      <h2>Mécanique / Réparation de voitures</h2>
+      <div class="personnel"><h3>Ibrahim Daher</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Ahmed Zeid</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Idriss Abdallah</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Abdallah Ibrahim</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="soutien">
+      <h2>Soutien scolaire / Cours particuliers</h2>
+      <div class="personnel"><h3>Oumalkhaire Houmed</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Zeinab Batio</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Ali Mohamed</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Marwa Zeid</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377257282">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377257282">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="informatique">
+      <h2>Informatique / Réparation PC et réseaux</h2>
+      <div class="personnel"><h3>Ahmed Hafed</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377123450">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123450">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Nassim Abdallah</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377123451">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123451">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Sharif Mahfoud</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377123452">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123452">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Daher Ismael</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377123453">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123453">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="peinture">
+      <h2>Peinture / Rénovation intérieure</h2>
+      <div class="personnel"><h3>Nicolas John</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377123450">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123450">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Ahmed Hailu</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377123451">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123451">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Ismael Dirieh</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377123452">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123452">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Mohamed Saleh</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377123453">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123453">💬 WhatsApp</a></div>
+    </div>
+
+    <div class="category" id="menuiserie">
+      <h2>Menuiserie / Travaux bois</h2>
+      <div class="personnel"><h3>Youssouf Mohamed</h3><p>Quartier : Balbala</p><a class="btn btn-call" href="tel:+25377123450">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123450">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Matin Gouled</h3><p>Quartier : Gabode</p><a class="btn btn-call" href="tel:+25377123451">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123451">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Mahfoud Ahmed</h3><p>Quartier : Quartier 7</p><a class="btn btn-call" href="tel:+25377123452">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123452">💬 WhatsApp</a></div>
+      <div class="personnel"><h3>Omar Kamal</h3><p>Quartier : Quartier 3</p><a class="btn btn-call" href="tel:+25377123453">📞 Appeler</a><a class="btn btn-whatsapp" href="https://wa.me/25377123453">💬 WhatsApp</a></div>
+    </div>
+
+  </div>
+
+  <script>
+    const searchBar = document.getElementById("searchBar");
+    searchBar.addEventListener("keyup", function() {
+      let filter = searchBar.value.toLowerCase();
+      let personnels = document.getElementsByClassName("personnel");
+      for (let i = 0; i < personnels.length; i++) {
+        let txt = personnels[i].textContent.toLowerCase();
+        personnels[i].style.display = txt.includes(filter) ? "" : "none";
+      }
+    });
+  </script>
+</body
